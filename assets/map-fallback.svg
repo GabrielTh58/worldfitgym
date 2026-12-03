@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" preserveAspectRatio="xMidYMid slice">
+  <!-- Mapa de reserva do Contato: aparece só quando o Google Maps não carrega -->
+  <rect width="1000" height="800" fill="#efede8"/>
+  <path d="M640 470 L860 420 L900 600 L700 660 Z" fill="#dcebd5"/>
+  <path d="M-20 720 C150 650 260 760 420 700 S700 760 1020 690" fill="none" stroke="#cfe3ef" stroke-width="22"/>
+  <g stroke="#fff" fill="none">
+    <path stroke-width="5" d="M-40 -20L20 820M132 -20L192 820M476 -20L536 820M562 -20L622 820M648 -20L708 820M734 -20L794 820M-20 30L1020 -60M-20 104L1020 14M-20 474L1020 384M-20 548L1020 458M-20 696L1020 606M-20 770L1020 680"/>
+    <path stroke-width="6" d="M46 -20L106 820M304 -20L364 820M390 -20L450 820M820 -20L880 820M992 -20L1052 820M-20 326L1020 236M-20 400L1020 310M-20 622L1020 532"/>
+    <path stroke-width="7" d="M-20 178L1020 88M-20 252L1020 162"/>
+    <path stroke-width="8" d="M218 -20L278 820M906 -20L966 820"/>
+    <path stroke-width="16" d="M-20 560L1020 250"/>
+    <path stroke-width="14" d="M300 -20L420 820"/>
+  </g>
+  <path d="M-20 560L1020 250" stroke="#f6e7b0" stroke-width="4" fill="none"/>
+</svg>
