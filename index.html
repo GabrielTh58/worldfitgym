@@ -174,17 +174,17 @@
 
   <!-- DESTAQUES -->
   <section class="features" aria-label="Destaques">
-    <article class="feature feature--1 reveal reveal--down" style="--d:800ms">
+    <article class="feature feature--1 reveal reveal--down" style="--d:350ms">
       <svg class="feature__icon" aria-hidden="true"><use href="#i-dumbbell"/></svg>
       <h2>TREINO COM PROPÓSITO</h2>
       <p>Nada de exercícios jogados ao acaso. Tudo é pensado para gerar evolução real, sem desperdício de tempo.</p>
     </article>
-    <article class="feature feature--2 reveal reveal--down" style="--d:950ms">
+    <article class="feature feature--2 reveal reveal--down" style="--d:750ms">
       <svg class="feature__icon" aria-hidden="true"><use href="#i-check-circle"/></svg>
       <h2>ACOMPANHAMENTO DE VERDADE</h2>
       <p>Você não treina sozinho. Orientação constante para executar melhor, evitar erros e acelerar resultados.</p>
     </article>
-    <article class="feature feature--3 reveal reveal--down" style="--d:1100ms">
+    <article class="feature feature--3 reveal reveal--down" style="--d:1150ms">
       <svg class="feature__icon" aria-hidden="true"><use href="#i-clock"/></svg>
       <h2 class="is-yellow">HORÁRIOS FLEXÍVEIS</h2>
       <p>Aberto todos os dias, inclusive domingos, para você treinar no horário que melhor se encaixa à sua rotina.</p>
@@ -330,20 +330,22 @@
 
   <!-- CONTATO -->
   <section class="visit" id="contato">
-    <div class="container">
-      <header class="section-head">
+    <div class="container visit__grid">
+      <div class="visit__content">
         <p class="eyebrow reveal">ONDE ESTAMOS</p>
         <h2 class="h2 reveal" style="--d:80ms">VENHA NOS VISITAR</h2>
-        <p class="section-head__sub reveal" style="--d:140ms">Passe aqui para conhecer o espaço e tirar suas dúvidas com a nossa equipe. Se preferir, chame no WhatsApp antes de vir.</p>
-      </header>
-      <div class="visit__grid">
-        <div class="visit__info reveal">
-          <div class="info">
-            <span class="info__icon"><svg aria-hidden="true"><use href="#i-pin"/></svg></span>
-            <div><h3>Endereço</h3><p>R. José Armindo de Paula, 239, Curitiba</p></div>
-          </div>
-          <div class="info">
-            <span class="info__icon"><svg aria-hidden="true"><use href="#i-clock"/></svg></span>
+        <p class="lead visit__lead reveal" style="--d:140ms">Passe aqui para conhecer o espaço e tirar suas dúvidas com a nossa equipe. Se preferir, chame no WhatsApp antes de vir.</p>
+
+        <ul class="visit__list">
+          <li class="visit__item reveal" style="--d:200ms">
+            <span class="visit__dot-ic"><svg aria-hidden="true"><use href="#i-pin"/></svg></span>
+            <div>
+              <h3>Endereço</h3>
+              <p>R. José Armindo de Paula, 239 · Curitiba - PR</p>
+            </div>
+          </li>
+          <li class="visit__item reveal" style="--d:260ms">
+            <span class="visit__dot-ic"><svg aria-hidden="true"><use href="#i-clock"/></svg></span>
             <div>
               <h3>Horários</h3>
               <!-- EDITE OS HORÁRIOS AQUI: um <li> por linha -->
@@ -352,20 +354,26 @@
                 <li><span>Sáb, Dom e feriados</span><span>08h às 13h</span></li>
               </ul>
             </div>
-          </div>
-          <div class="info">
-            <span class="info__icon"><svg aria-hidden="true"><use href="#i-phone"/></svg></span>
-            <div><h3>Telefone</h3><p><a href="tel:+5541998562103">(41) 99856-2103</a></p></div>
-          </div>
-          <div class="visit__actions">
-            <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=R.+Jose+Armindo+de+Paula%2C+239%2C+Curitiba" target="_blank" rel="noopener">COMO CHEGAR</a>
-            <a class="btn btn--line js-wa" data-msg="Olá! Vim pelo site e queria saber mais sobre a World Fit." href="https://wa.me/5541998562103">CHAMAR NO WHATSAPP</a>
-          </div>
+          </li>
+          <li class="visit__item reveal" style="--d:320ms">
+            <span class="visit__dot-ic"><svg aria-hidden="true"><use href="#i-phone"/></svg></span>
+            <div>
+              <h3>Telefone</h3>
+              <p><a href="tel:+5541998562103">(41) 99856-2103</a></p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="visit__actions reveal" style="--d:380ms">
+          <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=R.+Jose+Armindo+de+Paula%2C+239%2C+Curitiba" target="_blank" rel="noopener">COMO CHEGAR</a>
+          <a class="btn btn--dark js-wa" data-msg="Olá! Vim pelo site e queria saber mais sobre a World Fit." href="https://wa.me/5541998562103">CHAMAR NO WHATSAPP</a>
         </div>
-        <div class="visit__map reveal reveal--fade" id="map" style="--d:120ms">
+      </div>
+
+      <div class="visit__media reveal" style="--d:160ms">
+        <div class="visit__map" id="map">
           <div class="map-fallback" aria-hidden="true"></div>
           <iframe title="Mapa da World Fit" src="https://www.google.com/maps?q=R.+Jose+Armindo+de+Paula%2C+239%2C+Curitiba&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-          <span class="map-tag"><span class="map-tag__dot"></span>WORLD FIT ACADEMIA</span>
         </div>
       </div>
     </div>
